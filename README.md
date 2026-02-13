@@ -1,4 +1,4 @@
-# goose-landingpage-html-css-
+# goose-landingpage-html-css
 
 # Landingpage – HTML & CSS
 
