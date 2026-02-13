@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Projekt - Landingpage (HTML/CSS)</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" href="./img/gus-anim.gif" as="image" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <section class="main-page">
+      <div class="wrapper">
+        <img src="img/logo.svg" alt="GOIT logo" class="goit-logo" />
+        <div class="main-page-text-container">
+          <p class="main-page-hello-text">
+            Mein erstes selbstständig umgesetztes Webprojekt mit HTML und CSS.
+          </p>
+
+          <h1 class="main-page-title">
+            Frontend Projekt - Landingpage (HTML/CSS)
+          </h1>
+
+          <p class="main-page-descr">
+            Erstes eigenständig umgesetztes Webprojekt mit Fokus auf Struktur,
+            Layout und Benutzerinteraktion.
+          </p>
+
+          <button class="main-page-btn" id="go-to-form-btn">
+            Mehr erfahren
+          </button>
+        </div>
+        <img src="img/gus.svg" alt="Illustration" />
+      </div>
+    </section>
+
+    <section class="facts">
+      <img src="img/trezub.svg" alt="Icon" class="form-trezub" />
+      <h2 class="facts-title">Technische Umsetzung and Struktur</h2>
+      <p class="facts-descr">
+        Technische Umsetzung einer Landingpage mit Fokus auf Struktur,
+        Lesbarkeit und sauberem Code.
+      </p>
+
+      <div class="wrapper">
+        <div class="facts-item">
+          <img src="img/gus1.svg" alt="gus fact 1" />
+          <h3 class="facts-item-title">HTML-Struktur & Navigation</h3>
+          <p class="facts-item-descr">
+            Saubere Inhaltsgliederung durch Header, Sections und klare
+            Hierarchie.
+          </p>
+        </div>
+        <div class="facts-item">
+          <img src="img/gus2.svg" alt="gus fact 2" />
+          <h3 class="facts-item-title">Saubere Struktur & Lesbarkeit</h3>
+          <p class="facts-item-descr">
+            Optimierte Textstruktur und klare visuelle Hierarchie.
+          </p>
+        </div>
+        <div class="facts-item">
+          <img src="img/gus3.svg" alt="gus fact 3" />
+          <h3 class="facts-item-title">Flexible Layout-Struktur</h3>
+          <p class="facts-item-descr">
+            CSS-basierte Positionierung und skalierbare Inhalte.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-container">
+      <form action="#" class="form" id="form">
+        <img src="img/trezub.svg" alt="trezub" class="form-trezub" />
+        <h2 class="form-title">Kontakt aufnehmen</h2>
+        <p class="form-descr">
+          Kurzes Beispiel für ein Formular mit interaktivem Feedback.
+        </p>
+
+        <div class="form-field form-field-name">
+          <label for="user-name" class="form-field-label">Name</label>
+          <input
+            type="text"
+            id="user-name"
+            class="form-input form-input-name"
+          />
+        </div>
+        <div class="form-field form-field-e-mail">
+          <label for="user-e-mail" class="form-field-label">E-Mail</label>
+          <input
+            type="e-mail"
+            id="user-e-mail"
+            class="form-input form-input-e-mail"
+          />
+        </div>
+        <button type="submit" class="form-btn" id="launch-btn">Absenden</button>
+      </form>
+    </section>
+
+    <script src="js/form.js"></script>
+    <section class="project-info">
+      <h2>Ziel des Projekts</h2>
+      <p>
+        Ziel des Projekts war die praktische Anwendung von HTML und CSS.
+        Besonderer Fokus lag auf: • semantischer Struktur • sauberer
+        CSS-Gliederung • Umsetzung eines Layouts ohne Frameworks
+      </p>
+
+      <h2>Meine Rolle</h2>
+      <ul>
+        <li>• HTML-Struktur erstellt</li>
+        <li>• CSS-Layout umgesetzt</li>
+        <li>• einfache Interaktion realisiert</li>
+        <li>• Projektstruktur selbstständig aufgebaut</li>
+        <li>• Formular implementiert</li>
+        <li>• CSS-Animation integriert</li>
+      </ul>
+    </section>
+  </body>
+</html>
